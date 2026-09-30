@@ -605,7 +605,7 @@ export default function EcoFleetContent() {
 
               <motion.div {...rv(0.05)} className="space-y-4 text-slate-600 leading-relaxed mb-2">
                 <p>
-                  Commercial fleets know they must decarbonise, but the path to get there is rarely
+                  Commercial fleets know they must decarbonise. But the path to get there is rarely
                   straightforward. Operators are balancing vehicle performance, depot constraints,
                   driver needs and whole-life costs, all while regulations and technologies continue
                   to evolve.
