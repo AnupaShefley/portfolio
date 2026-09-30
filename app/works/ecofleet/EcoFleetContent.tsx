@@ -854,7 +854,7 @@ export default function EcoFleetContent() {
                     items={[
                       'Toggle between transition plans',
                       'View cost and emissions over time',
-                      'Export summary-ready views',
+                      'Export summary ready views',
                       'Adjust assumptions mid-discussion',
                     ]}
                   />
@@ -935,7 +935,7 @@ export default function EcoFleetContent() {
                   },
                   {
                     title: 'Stronger credibility',
-                    desc: 'Demonstrating implementation awareness strengthened design authority.',
+                    desc: 'Demonstrating implementation awareness strengthened design authority',
                   },
                 ].map((card, i) => (
                   <motion.article
