@@ -124,19 +124,10 @@ export default function Skills() {
             initial={{ opacity: 0, y: 20, filter: 'blur(6px)' }}
             animate={isInView ? { opacity: 1, y: 0, filter: 'blur(0px)' } : { opacity: 0, y: 20, filter: 'blur(6px)' }}
             transition={{ duration: 0.8, delay: 0.3 }}
-            className="text-4xl md:text-5xl font-serif font-bold text-teal-dark mb-3 text-center md:text-left"
+            className="text-4xl md:text-5xl font-serif font-bold text-teal-dark mb-8 text-center md:text-left"
           >
             Expertise
           </motion.h2>
-          <motion.p
-            initial={{ opacity: 0 }}
-            animate={isInView ? { opacity: 1 } : { opacity: 0 }}
-            transition={{ duration: 0.6, delay: 0.45 }}
-            className="flex items-center gap-1.5 text-xs text-teal-dark/50 mb-8 justify-center md:justify-start"
-          >
-            <span className="text-violet-500 text-[10px]">✦</span>
-            <span>AI-assisted tools</span>
-          </motion.p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-10 items-stretch">
             <motion.div

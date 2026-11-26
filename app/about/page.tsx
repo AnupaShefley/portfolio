@@ -3,7 +3,6 @@ import ScrollProgress from '@/components/ScrollProgress'
 import Header from '@/components/Header'
 import About from '@/components/About'
 import Skills from '@/components/Skills'
-import PhilosophySection from '@/components/PhilosophySection'
 import ApproachSection from '@/components/ApproachSection'
 import SectionDivider from '@/components/SectionDivider'
 import Footer from '@/components/Footer'
@@ -22,9 +21,6 @@ export default function AboutPage() {
       <div className="pt-20">
         <About />
         <Skills />
-        <SectionDivider topColor="#E0F2F1" bottomColor="#2E473C" />
-        <PhilosophySection />
-        <SectionDivider topColor="#2E473C" bottomColor="#E0F2F1" />
         <ApproachSection />
         <SectionDivider topColor="#E0F2F1" bottomColor="#2E473C" />
         <Footer />
